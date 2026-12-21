@@ -23,7 +23,7 @@
   "dependencies": {
     "coffeescript": "2.7.1",
     "glob": "^15.0.8",
-    "ignore": "^7.0.17",
+    "ignore": "^7.0.18",
     "resolve": "^1.22.14",
     "strip-json-comments": "^5.1.0",
     "yargs": "^18.2.1"
