@@ -1,3 +1,10 @@
+## [5.2.16](https://github.com/coffeelint/coffeelint/compare/v5.2.15...v5.2.16) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** bump glob to v15 to resolve minimatch and glob advisories ([ccc59db](https://github.com/coffeelint/coffeelint/commit/ccc59db5d6789babfdc071831e9be87ae8a2d569))
+
 ## [5.2.15](https://github.com/coffeelint/coffeelint/compare/v5.2.14...v5.2.15) (2026-10-28)
 
 
